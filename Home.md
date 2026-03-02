@@ -4,3 +4,19 @@ If you like [SQL](https://en.wikipedia.org/wiki/SQL) but dislike the boilerplate
 
 > [!NOTE]
 > Think of [Dapper](https://www.learndapper.com) and its alternatives, but less advanced/powerful.
+
+## Quick start
+Install the latest version of **SQL Mapper for .NET** with your package manager:
+
+```shell
+# .NET with NuGet
+dotnet add package Belin.Sql
+
+# PowerShell with PSResourceGet
+Install-PSResource Sql
+```
+
+For detailed instructions, see the [installation guide](Installation).
+
+## Usage
+(TODO)
